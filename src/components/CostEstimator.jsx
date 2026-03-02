@@ -48,7 +48,7 @@ export default function CostEstimator() {
                 <select
                   value={projectType}
                   onChange={(e) => { setProjectType(e.target.value); setCalculated(false) }}
-                  className="w-full border-2 border-neutral-200 rounded-lg px-4 py-3 focus:border-accent focus:outline-none transition-colors bg-white"
+                  className="w-full border-2 border-neutral-200 rounded-lg ps-4 pe-10 py-3 focus:border-accent focus:outline-none transition-colors bg-white"
                 >
                   {rates && Object.keys(rates).map(key => (
                     <option key={key} value={key}>

@@ -143,7 +143,7 @@ export default function QuoteForm() {
                   type="date"
                   value={formData.timeline}
                   onChange={(e) => update('timeline', e.target.value)}
-                  className="w-full border-2 border-neutral-200 rounded-lg px-4 py-3 focus:border-accent focus:outline-none transition-colors"
+                  className="w-full border-2 border-neutral-200 rounded-lg ps-4 pe-10 py-3 focus:border-accent focus:outline-none transition-colors"
                 />
               </div>
 
