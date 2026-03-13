@@ -58,7 +58,7 @@ export default function About() {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80"
+                src="/buildpro/team.jpg"
                 alt="Construction team"
                 className="w-full aspect-[4/3] object-cover"
               />

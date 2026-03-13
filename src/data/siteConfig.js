@@ -49,8 +49,8 @@ export const siteConfig = {
     {
       id: 1,
       category: 'residential',
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
-      beforeImage: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&q=80',
+      image: '/buildpro/projects1.jpg',
+      beforeImage: null,
       location: 'Amsterdam',
       year: '2024',
       duration: '8 maanden',
@@ -64,8 +64,8 @@ export const siteConfig = {
     {
       id: 2,
       category: 'renovation',
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80',
-      beforeImage: 'https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=800&q=80',
+      image: '/buildpro/projects2.jpg',
+      beforeImage: null,
       location: 'Utrecht',
       year: '2024',
       duration: '4 maanden',
@@ -79,7 +79,7 @@ export const siteConfig = {
     {
       id: 3,
       category: 'commercial',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80',
+      image: '/buildpro/projects3.jpg',
       beforeImage: null,
       location: 'Rotterdam',
       year: '2023',
@@ -94,8 +94,8 @@ export const siteConfig = {
     {
       id: 4,
       category: 'interior',
-      image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80',
-      beforeImage: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80',
+      image: '/buildpro/projects4.jpg',
+      beforeImage: null,
       location: 'Den Haag',
       year: '2024',
       duration: '3 maanden',
@@ -109,7 +109,7 @@ export const siteConfig = {
     {
       id: 5,
       category: 'residential',
-      image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80',
+      image: '/buildpro/projects5.jpg',
       beforeImage: null,
       location: 'Haarlem',
       year: '2023',
@@ -124,8 +124,8 @@ export const siteConfig = {
     {
       id: 6,
       category: 'renovation',
-      image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80',
-      beforeImage: 'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80',
+      image: '/buildpro/projects6.jpg',
+      beforeImage: null,
       location: 'Amsterdam',
       year: '2024',
       duration: '5 maanden',
@@ -190,7 +190,7 @@ export const siteConfig = {
   blogPosts: [
     {
       id: 1,
-      image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
+      image: '/buildpro/tipsandnews1.jpg',
       date: '2024-11-15',
       readTime: 5,
       title: {
@@ -206,7 +206,7 @@ export const siteConfig = {
     },
     {
       id: 2,
-      image: 'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80',
+      image: '/buildpro/tipsandnews2.jpg',
       date: '2024-10-28',
       readTime: 4,
       title: {
@@ -222,7 +222,7 @@ export const siteConfig = {
     },
     {
       id: 3,
-      image: 'https://images.unsplash.com/photo-1541123603104-512919d6a96c?w=800&q=80',
+      image: '/buildpro/tipsandnews3.jpg',
       date: '2024-10-10',
       readTime: 6,
       title: {
